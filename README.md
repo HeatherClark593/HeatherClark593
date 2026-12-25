@@ -1,16 +1,15 @@
-## Hi there 👋
+# Morning, I'm HeatherClark593 🪐
 
-<!--
-**HeatherClark593/HeatherClark593** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software architect · JavaScript
 
-Here are some ideas to get you started:
+Just a dev and a terminal. | Android developer • Python • native Estonian, learning Croatian • retro computing 🎯 🌿
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Right now:** Building a bot for personal use; Learning TypeScript and Scala.
+
+**Toolbox:** Swift, Ruby, Python & FastAPI, Python & PyTorch, Perl, Go & Docker, TypeScript & Node.js
+
+**When I'm not coding:** Loves violin and baking bread. Will happily debate editor themes.
+
+**About me:** Software architect · JavaScript.
+
+**Interests:** type systems, performance and open source
